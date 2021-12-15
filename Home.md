@@ -2,6 +2,8 @@
 <p>Team Members: Benjamin Hyun Sim and Minuk Lee<p>
 <p>Georgia Institute of Technology<p>
 <p>Watch our video presentation and demo<p>
+<p>Presentation (5min): <p>
+<p>Demonstration (5min): <p>
 
 ## Table of Content
 * Project Idea
@@ -18,9 +20,10 @@ Description of our project
 * Speaker, [https://www.sparkfun.com/products/9151](https://www.sparkfun.com/products/9151)
 * TFT LCD with touchscreen ILI9341, [https://www.adafruit.com/product/1770](https://www.adafruit.com/product/1770)
 * Capacitive touchpad MPR121, [https://www.sparkfun.com/products/retired/12017](https://www.sparkfun.com/products/retired/12017)
+* Transistor: 2N3904, [https://www.sparkfun.com/products/521](https://www.sparkfun.com/products/521)
+* Resistors: 330ohm, [ https://www.sparkfun.com/products/14490]( https://www.sparkfun.com/products/14490)
 
-## Schematic and Connection Guide
-### Schematic
+## Schematic 
 picture
 
 ### Connection Table
