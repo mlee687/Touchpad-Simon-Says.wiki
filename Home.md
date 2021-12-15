@@ -26,8 +26,6 @@ Description of our project
 ## Schematic 
 picture
 
-### Connection Table
-connection table
 
 ## Source Code
 Every source code is in "<>code" section of this repository. You can run your own by importing the repository in your MBed Compiler. Don't forget to include every libraries.
