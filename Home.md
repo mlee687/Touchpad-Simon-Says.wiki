@@ -6,10 +6,10 @@
 <p>Demonstration (5min): </p>
 
 ## Table of Content
-* Project Idea
-* Parts List
-* Schematic and Connection Guide
-* Source Code
+* [Project Idea](https://github.com/mlee687/Touchpad-Simon-Says/wiki#project-idea)
+* [Parts List](https://github.com/mlee687/Touchpad-Simon-Says/wiki#parts-list)
+* [Schematic](https://github.com/mlee687/Touchpad-Simon-Says/wiki#schematic)
+* [Source Code](https://github.com/mlee687/Touchpad-Simon-Says/wiki#source-code)
 * Future Direction
 
 ## Project Idea
@@ -31,3 +31,6 @@ connection table
 
 ## Source Code
 Every source code is in "<>code" section of this repository. You can run your own by importing the repository in your MBed Compiler. Don't forget to include every libraries.
+
+## Future Diretion
+We can implement more funny features in the future.
