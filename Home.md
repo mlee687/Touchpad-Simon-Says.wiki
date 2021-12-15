@@ -1,6 +1,6 @@
 # Touchpad Simon Says
-<p><strong>Team Members: Benjamin Hyun Sim and Minuk Lee</strong><p>
-<p><strong>Georgia Institute of Technology</strong><p>
+<p><strong>Team Members: Benjamin Hyun Sim and Minuk Lee<strong><p>
+<p><strong>Georgia Institute of Technology<strong><p>
 <p>Watch our video presentation and demo<p>
 <p>Presentation (5min): <p>
 <p>Demonstration (5min): <p>
