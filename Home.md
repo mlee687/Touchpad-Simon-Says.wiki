@@ -14,7 +14,10 @@
 Description of our project
 
 ## Parts List
-Mbed LPC 1768
+* Mbed LPC1768, [https://www.sparkfun.com/products/9564](https://www.sparkfun.com/products/9564) 
+* Speaker, [https://www.sparkfun.com/products/9151](https://www.sparkfun.com/products/9151)
+* TFT LCD with touchscreen ILI9341, [https://www.adafruit.com/product/1770](https://www.adafruit.com/product/1770)
+* Capacitive touchpad MPR121, [https://www.sparkfun.com/products/retired/12017](https://www.sparkfun.com/products/retired/12017)
 
 ## Schematic and Connection Guide
 ### Schematic
