@@ -10,7 +10,7 @@
 * [Parts List](https://github.com/mlee687/Touchpad-Simon-Says/wiki#parts-list)
 * [Schematic](https://github.com/mlee687/Touchpad-Simon-Says/wiki#schematic)
 * [Source Code](https://github.com/mlee687/Touchpad-Simon-Says/wiki#source-code)
-* Future Direction
+* [Future Direction](https://github.com/mlee687/Touchpad-Simon-Says/wiki#future-diretion)
 
 ## Project Idea
 Description of our project
