@@ -8,7 +8,7 @@ Demonstration Video: [https://youtu.be/ZLbeVJTuZow](https://youtu.be/ZLbeVJTuZow
 ## Table of Content
 * [Project Idea](https://github.com/mlee687/Touchpad-Simon-Says/wiki#project-idea)
 * [Parts List](https://github.com/mlee687/Touchpad-Simon-Says/wiki#parts-list)
-* [Schematic](https://github.com/mlee687/Touchpad-Simon-Says/wiki#schematic)
+* [Hardware setup](https://github.com/mlee687/Touchpad-Simon-Says/wiki#Hardware-setup)
 * [Source Code](https://github.com/mlee687/Touchpad-Simon-Says/wiki#source-code)
 * [Future Direction](https://github.com/mlee687/Touchpad-Simon-Says/wiki#future-diretion)
 
