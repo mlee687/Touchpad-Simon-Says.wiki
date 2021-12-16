@@ -15,6 +15,7 @@ Demonstration Video: [https://youtu.be/ZLbeVJTuZow](https://youtu.be/ZLbeVJTuZow
 
 
 ## Parts List
+[https://youtu.be/ZLbeVJTuZow](https://youtu.be/ZLbeVJTuZow)
 * Mbed LPC1768, [https://www.sparkfun.com/products/9564](https://www.sparkfun.com/products/9564) 
 * Speaker, [https://www.sparkfun.com/products/9151](https://www.sparkfun.com/products/9151)
 * TFT LCD with touchscreen ILI9341, [https://www.adafruit.com/product/1770](https://www.adafruit.com/product/1770)
