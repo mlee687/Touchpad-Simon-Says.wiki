@@ -1,8 +1,8 @@
 # Touchpad Simon Says
 <p><strong>Team Members: Benjamin Hyun Sim and Minuk Lee</strong></p>
 <p><strong>Georgia Institute of Technology</strong></p>
-<p>Watch our video presentation and demo</p>
-<p>Demonstration (5min): https://youtu.be/ZLbeVJTuZow</p>
+<p>Watch our project demonstration here!</p>
+<p>Demonstration Video: https://youtu.be/ZLbeVJTuZow</p>
 
 ## Table of Content
 * [Project Idea](https://github.com/mlee687/Touchpad-Simon-Says/wiki#project-idea)
@@ -12,7 +12,7 @@
 * [Future Direction](https://github.com/mlee687/Touchpad-Simon-Says/wiki#future-diretion)
 
 ## Project Idea
-Description of our project
+
 
 ## Parts List
 * Mbed LPC1768, [https://www.sparkfun.com/products/9564](https://www.sparkfun.com/products/9564) 
