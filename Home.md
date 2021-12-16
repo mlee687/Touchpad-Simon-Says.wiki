@@ -2,7 +2,7 @@
 <p><strong>Team Members: Benjamin Hyun Sim and Minuk Lee</strong></p>
 <p><strong>Georgia Institute of Technology</strong></p>
 <p>Watch our video presentation and demo</p>
-<p>Demonstration (5min): </p>
+<p>Demonstration (5min): https://youtu.be/ZLbeVJTuZow</p>
 
 ## Table of Content
 * [Project Idea](https://github.com/mlee687/Touchpad-Simon-Says/wiki#project-idea)
