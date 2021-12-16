@@ -14,6 +14,8 @@ Demonstration Video: [https://youtu.be/ZLbeVJTuZow](https://youtu.be/ZLbeVJTuZow
 
 ## Project Idea
 
+![device](https://github.com/mlee687/Touchpad-Simon-Says/blob/main/device.png)
+![turnon](https://github.com/mlee687/Touchpad-Simon-Says/blob/main/turnon.png)
 
 ## Parts List
 * Mbed LPC1768, [https://www.sparkfun.com/products/9564](https://www.sparkfun.com/products/9564) 
