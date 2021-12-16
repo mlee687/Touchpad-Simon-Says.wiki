@@ -2,7 +2,6 @@
 <p><strong>Team Members: Benjamin Hyun Sim and Minuk Lee</strong></p>
 <p><strong>Georgia Institute of Technology</strong></p>
 <p>Watch our video presentation and demo</p>
-<p>Presentation (5min): </p>
 <p>Demonstration (5min): </p>
 
 ## Table of Content
@@ -30,5 +29,5 @@ picture
 ## Source Code
 Every source code is in "<>code" section of this repository. You can run your own by importing the repository in your MBed Compiler. Don't forget to include every libraries.
 
-## Future Diretion
+## Future Direction
 We can implement more funny features in the future.
