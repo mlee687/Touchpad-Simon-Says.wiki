@@ -2,6 +2,7 @@
 <p><strong>Team Members: Benjamin Hyun Sim and Minuk Lee</strong></p>
 <p><strong>Georgia Institute of Technology</strong></p>
 <p>Watch our project demonstration here!</p>
+
 Demonstration Video: [https://youtu.be/ZLbeVJTuZow](https://youtu.be/ZLbeVJTuZow)
 
 ## Table of Content
@@ -15,7 +16,6 @@ Demonstration Video: [https://youtu.be/ZLbeVJTuZow](https://youtu.be/ZLbeVJTuZow
 
 
 ## Parts List
-[https://youtu.be/ZLbeVJTuZow](https://youtu.be/ZLbeVJTuZow)
 * Mbed LPC1768, [https://www.sparkfun.com/products/9564](https://www.sparkfun.com/products/9564) 
 * Speaker, [https://www.sparkfun.com/products/9151](https://www.sparkfun.com/products/9151)
 * TFT LCD with touchscreen ILI9341, [https://www.adafruit.com/product/1770](https://www.adafruit.com/product/1770)
