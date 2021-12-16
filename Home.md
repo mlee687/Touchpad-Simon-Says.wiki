@@ -24,8 +24,9 @@ Demonstration Video: [https://youtu.be/ZLbeVJTuZow](https://youtu.be/ZLbeVJTuZow
 * Resistors: 330ohm, [ https://www.sparkfun.com/products/14490]( https://www.sparkfun.com/products/14490)
 * Resistors: 4.7kohm, [https://www.adafruit.com/product/2783](https://www.adafruit.com/product/2783https://www.adafruit.com/product/2783)
 
-## Pinout
-![](https://github.com/mlee687/Touchpad-Simon-Says/blob/main/pinout.png)
+## Hardware setup
+![Pinout](https://github.com/mlee687/Touchpad-Simon-Says/blob/main/harware%20pinout.png)
+![Speaker Setup](https://github.com/mlee687/Touchpad-Simon-Says/blob/main/speaker.png)
 
 ## Source Code
 Every source code is in "<>code" section of this repository. You can run your own by importing the repository in your MBed Compiler. Don't forget to include every libraries.
