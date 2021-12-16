@@ -31,7 +31,10 @@ Demonstration Video: [https://youtu.be/ZLbeVJTuZow](https://youtu.be/ZLbeVJTuZow
 ![Speaker Setup](https://github.com/mlee687/Touchpad-Simon-Says/blob/main/speaker.png)
 
 ## Source Code
-Every source code is in "<>code" section of this repository. You can run your own by importing the repository in your MBed Compiler. Don't forget to include every libraries.
+Every source code is in "<>code" section of this repository. You can run your own by importing the repository in your MBed Compiler. Don't forget to include all necessary libraries.
 
-## Future Direction
-We can implement more funny features in the future.
+## Future Direction and Goals
+<p>For the purposes of this project, we were able to implement existing knowledge that was learned throughout the semester, such as the speaker and capacitive touchpad. In addition, we were able to expand our knowledge of MBed and similar hardware features in order to utilize different libraries, functions, and tools such as the larger 3.5" LCD screen.</p>
+<p>In addition, for future implementations, we hope to include a changing seed value for the random number generation function. As a result, we would be able to have different touchpad sequences for each round of games. Currently, the seed is at a constant default value, and the game repeats itself in an identical manner.</p>
+<p>Also, we would like to utilize the SD card reader and a higher quality speaker and amplifier in order to continuously play music throughout the duration of the game. Currently, we are using hard-coded frequencies and note durations in order to play the intro and outro music. However, utilizing the SD card reader and higher quality speaker would allow us to play audio files of popular music to make the overall gaming experience seem more appealing.</p>
+<p>Finally, we would like to utilize the full functionality of the larger LCD screen and implement a touchscreen user-input method. As a result, the user would have the option to play the game directly onto the touchscreen. However, due to lack of documentation and being unable to identify the proper libraries, this function was currently not feasible.</p>
